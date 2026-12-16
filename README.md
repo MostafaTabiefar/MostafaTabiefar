@@ -1,8 +1,10 @@
 # Hi, I'm Mostafa 👋
 
-I'm a Business Intelligence developer in Tehran. I build dashboards, data models and the SQL behind them, and I share the parts that other BI teams can reuse.
+I'm a Business Intelligence developer based in Tehran. I work on the whole path from SQL Server to the dashboard: the queries, the data model, the DAX and the report people open every morning.
 
-**Power BI · DAX · SQL Server · SSRS · Grafana**
+When I solve a problem that other BI teams are likely to have, I turn the solution into an open-source project. Everything here is MIT-licensed, so use it, change it and tell me what is missing.
+
+**Power BI · DAX · Power Query · SQL Server · SSRS · Grafana**
 
 ## Projects
 
@@ -10,33 +12,33 @@ I'm a Business Intelligence developer in Tehran. I build dashboards, data models
 
 | Project | What it does |
 |---|---|
-| [Report-Server-Monitoring](https://github.com/MostafaTabiefar/Report-Server-Monitoring) | Shows who uses your Power BI Report Server, who can access what, and which refreshes fail |
-| [Reporting-Service-SSRS-Monitoring](https://github.com/MostafaTabiefar/Reporting-Service-SSRS-Monitoring) | The same for SSRS: executions, slow and unused reports, access and subscription errors |
-| [DAX-Best-Practices](https://github.com/MostafaTabiefar/DAX-Best-Practices) | Copy-paste DAX patterns with the edge cases handled, and tests |
-| [Shamsi-Persian-Calendar-in-Power-Query](https://github.com/MostafaTabiefar/Shamsi-Persian-Calendar-in-Power-Query) | A 38-column Shamsi (Jalali) date table for Power BI and Excel, in one script |
+| [Report-Server-Monitoring](https://github.com/MostafaTabiefar/Report-Server-Monitoring) | A ready-made dashboard and T-SQL queries for Power BI Report Server. See which reports people use, who has access to them and which scheduled refreshes failed |
+| [Reporting-Service-SSRS-Monitoring](https://github.com/MostafaTabiefar/Reporting-Service-SSRS-Monitoring) | The same idea for SSRS. Find slow and unused reports, check user access and catch failed subscriptions |
+| [DAX-Best-Practices](https://github.com/MostafaTabiefar/DAX-Best-Practices) | 15 best practices and 10 tested patterns to copy into your model, with blanks, negative values and unfinished periods already handled |
+| [Shamsi-Persian-Calendar-in-Power-Query](https://github.com/MostafaTabiefar/Shamsi-Persian-Calendar-in-Power-Query) | A complete Shamsi (Jalali) date table for Power BI and Excel: 38 columns from one Power Query script |
 
 ### SQL Server
 
 | Project | What it does |
 |---|---|
-| [sql-server-query-store-tuning](https://github.com/MostafaTabiefar/sql-server-query-store-tuning) | Finds slow queries with Query Store, then checks that the faster version returns the same output |
+| [sql-server-query-store-tuning](https://github.com/MostafaTabiefar/sql-server-query-store-tuning) | A step-by-step method and tools to find slow queries, rewrite them and check that the output is still the same. One procedure went from 491 seconds to 0.4 |
 
 ### Grafana
 
 | Project | What it does |
 |---|---|
-| [grafana-echarts-design-kit](https://github.com/MostafaTabiefar/grafana-echarts-design-kit) | KPI cards, trends against target and ranked bars, with a demo that needs no database |
-| [grafana-dashboard-workflow](https://github.com/MostafaTabiefar/grafana-dashboard-workflow) | Edits live dashboards safely: check, preview, approve, then publish |
+| [grafana-echarts-design-kit](https://github.com/MostafaTabiefar/grafana-echarts-design-kit) | KPI cards, trends against target and ranked bars for polished Grafana dashboards. The demo runs without a database |
+| [grafana-dashboard-workflow](https://github.com/MostafaTabiefar/grafana-dashboard-workflow) | Change a live dashboard without breaking it: test the edit, review a preview copy, then publish it |
 
-### Sharing work safely
+### Open-source safety
 
 | Project | What it does |
 |---|---|
-| [publish-safe-kit](https://github.com/MostafaTabiefar/publish-safe-kit) | Scans a repository for secrets, internal addresses and private names before you publish it |
+| [publish-safe-kit](https://github.com/MostafaTabiefar/publish-safe-kit) | Scans a project for passwords, internal addresses and private names before you make it public, and blocks the commit if it finds any |
 
 ## Contact
 
-Questions and ideas are welcome. You can also open an issue in the project they are about.
+Have a question, an idea or a similar problem? Send me a message. For a bug, please open an issue in that project.
 
 - Telegram: [@Mostafat99](https://t.me/Mostafat99)
 - LinkedIn: [mostafa-tabiefar](https://www.linkedin.com/in/mostafa-tabiefar)
