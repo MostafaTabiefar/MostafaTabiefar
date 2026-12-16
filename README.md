@@ -4,8 +4,6 @@ I'm a Business Intelligence developer in Tehran. I build dashboards, data models
 
 **Power BI · DAX · SQL Server · SSRS · Grafana**
 
-<a href="https://github.com/MostafaTabiefar/grafana-echarts-design-kit"><img src="https://raw.githubusercontent.com/MostafaTabiefar/grafana-echarts-design-kit/main/assets/screenshots/dashboard.png" alt="Sales dashboard from the Grafana ECharts design kit, on synthetic data" width="820"></a>
-
 ## Projects
 
 ### Power BI and reporting
@@ -36,14 +34,9 @@ I'm a Business Intelligence developer in Tehran. I build dashboards, data models
 |---|---|
 | [publish-safe-kit](https://github.com/MostafaTabiefar/publish-safe-kit) | Scans a repository for secrets, internal addresses and private names before you publish it |
 
-<div dir="rtl">
-
-## فارسی
-
-توسعه‌دهنده‌ی هوش تجاری هستم و ابزارهایی را که به کار تیم‌های BI دیگر هم می‌آیند اینجا منتشر می‌کنم. بیشتر پروژه‌ها راهنمای فارسی دارند و جدول تاریخ شمسی برای Power BI هم بین آن‌هاست.
-
-</div>
-
 ## Contact
 
-Questions and ideas are welcome on [LinkedIn](https://www.linkedin.com/in/mostafa-tabiefar), or as an issue in the project they are about.
+Questions and ideas are welcome. You can also open an issue in the project they are about.
+
+- Telegram: [@Mostafat99](https://t.me/Mostafat99)
+- LinkedIn: [mostafa-tabiefar](https://www.linkedin.com/in/mostafa-tabiefar)
