@@ -14,6 +14,7 @@ When I solve a problem that other BI teams are likely to have, I turn the soluti
 |---|---|
 | [Report-Server-Monitoring](https://github.com/MostafaTabiefar/Report-Server-Monitoring) | A ready-made dashboard and T-SQL queries for Power BI Report Server. See which reports people use, who has access to them and which scheduled refreshes failed |
 | [Reporting-Service-SSRS-Monitoring](https://github.com/MostafaTabiefar/Reporting-Service-SSRS-Monitoring) | The same idea for SSRS. Find slow and unused reports, check user access and catch failed subscriptions |
+| [powerbi-tabular-performance-playbook](https://github.com/MostafaTabiefar/powerbi-tabular-performance-playbook) | Make Tabular and Power BI models smaller and faster without changing a single number in the reports. On one production model it cut slow measures from 20 seconds to under 0.1 |
 | [DAX-Best-Practices](https://github.com/MostafaTabiefar/DAX-Best-Practices) | 15 best practices and 10 tested patterns to copy into your model, with blanks, negative values and unfinished periods already handled |
 | [Shamsi-Persian-Calendar-in-Power-Query](https://github.com/MostafaTabiefar/Shamsi-Persian-Calendar-in-Power-Query) | A complete Shamsi (Jalali) date table for Power BI and Excel: 38 columns from one Power Query script |
 
