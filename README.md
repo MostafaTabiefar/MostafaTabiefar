@@ -4,7 +4,7 @@ I'm a Business Intelligence developer based in Tehran. I work on the whole path 
 
 When I solve a problem that other BI teams are likely to have, I turn the solution into an open-source project. Everything here is MIT-licensed, so use it, change it and tell me what is missing.
 
-**Power BI · DAX · Power Query · SQL Server · SSRS · Grafana**
+**Power BI · DAX · Power Query · SQL Server · SSRS · Grafana · Metabase**
 
 ## Projects
 
@@ -30,6 +30,13 @@ When I solve a problem that other BI teams are likely to have, I turn the soluti
 |---|---|
 | [grafana-echarts-design-kit](https://github.com/MostafaTabiefar/grafana-echarts-design-kit) | KPI cards, trends against target and ranked bars for polished Grafana dashboards. The demo runs without a database |
 | [grafana-dashboard-workflow](https://github.com/MostafaTabiefar/grafana-dashboard-workflow) | Change a live dashboard without breaking it: test the edit, review a preview copy, then publish it |
+
+### Metabase
+
+| Project | What it does |
+|---|---|
+| [metabase-design-kit](https://github.com/MostafaTabiefar/metabase-design-kit) | Colours that work in light and dark mode, one ready-made card for each kind of question, and automatic layout. Describe what each card shows and the kit builds the rest |
+| [metabase-dashboard-workflow](https://github.com/MostafaTabiefar/metabase-dashboard-workflow) | Build or change a dashboard from a prompt with any AI agent: every query is tested with several filters, and a preview copy is checked before anything goes live |
 
 ### Open-source safety
 
