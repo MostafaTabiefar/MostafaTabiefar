@@ -33,6 +33,7 @@ Every project ships an `AGENTS.md` and agent skills, so Claude Code, Codex, Open
 | Project | What it does |
 |---|---|
 | [grafana-dashboard-workflow](https://github.com/MostafaTabiefar/grafana-dashboard-workflow) | Change a live dashboard without breaking it: test the edit, review a preview copy, then publish it |
+| [grafana-performance-playbook](https://github.com/MostafaTabiefar/grafana-performance-playbook) | Find out why a dashboard or the Grafana server is slow: lint the dashboard offline, time every panel's queries, then apply the fixes only after they are approved |
 | [grafana-echarts-design-kit](https://github.com/MostafaTabiefar/grafana-echarts-design-kit) | KPI cards, trends against target and ranked bars for polished Grafana dashboards. The demo runs without a database |
 
 ### Metabase
