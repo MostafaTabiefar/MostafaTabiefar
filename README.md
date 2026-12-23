@@ -1,12 +1,19 @@
 # Hi, I'm Mostafa 👋
 
-I'm a Business Intelligence developer based in Tehran. I work on the whole path from SQL Server to the dashboard: the queries, the data model, the DAX and the report people open every morning.
+I'm a senior Business Intelligence developer based in Tehran, with 5+ years of building BI for high-traffic data. I work on the whole path from the source database to the dashboard: the pipelines, the data model, the measures and the report people open every morning. I'm not tied to one vendor: I work across several stacks and pick the one that fits the job.
 
 When I solve a problem that other BI teams are likely to have, I turn the solution into an open-source project. Each one is built and tested on real work, then rebuilt on synthetic data so anyone can run it. The code is MIT-licensed: use it, change it and tell me what is missing.
 
-**Power BI · DAX · Power Query · Analysis Services · SQL Server · SSRS · Grafana · Metabase**
+## My stacks
 
-### Ready for AI coding agents
+| Stack | Tools |
+|---|---|
+| **Microsoft BI** | SQL Server (T-SQL, Query Store, tuning) · SSIS · SSAS Tabular and Multidimensional · SSRS · Power BI (DAX, Power Query, Report Server, Service, RLS) |
+| **Modern data stack** | dbt · ClickHouse · Grafana · Metabase |
+| **Agentic AI** | AI agents that build and review BI work safely: Claude Code, Codex, MCP servers and agent skills |
+| **Everyday tools** | DAX Studio · Tabular Editor · Python · Git |
+
+## Ready for AI coding agents
 
 Every project ships an `AGENTS.md` and agent skills, so Claude Code, Codex, OpenCode, Gemini CLI, Cursor and Copilot can follow the same safe workflow you would: read-only checks first, synthetic test data, and no change to a live server or dashboard until a person approves it.
 
