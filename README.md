@@ -1,6 +1,6 @@
 # Hi, I'm Mostafa 👋
 
-I'm a senior Business Intelligence developer based in Tehran, with 5+ years of building BI for high-traffic data. I work on the whole path from the source database to the dashboard: the pipelines, the data model, the measures and the report people open every morning. I'm not tied to one vendor: I work across several stacks and pick the one that fits the job.
+I'm a senior Business Intelligence developer based in Tehran, with 6+ years of building BI for high-traffic data. I work on the whole path from the source database to the dashboard: the pipelines, the data model, the measures and the report people open every morning. I'm not tied to one vendor: I work across several stacks and pick the one that fits the job.
 
 When I solve a problem that other BI teams are likely to have, I turn the solution into an open-source project. Each one is built and tested on real work, then rebuilt on synthetic data so anyone can run it. The code is MIT-licensed: use it, change it and tell me what is missing.
 
